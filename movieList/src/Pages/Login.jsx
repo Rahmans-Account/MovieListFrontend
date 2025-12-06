@@ -37,7 +37,7 @@ export default function Login() {
       try {
         // Send POST request to your backend login API using Axios
         const response = await axios.post(
-          "http://localhost:5003/api/auth/login",
+          "http://localhost:5050/api/auth/login",
           {
             // Replace with your actual backend URL and endpoint
             email: form.email,
@@ -46,7 +46,7 @@ export default function Login() {
         );
 
         // Assuming the backend returns { token: "jwt-token-here" } in response.data
-        const { token } = response.data.data;
+        const { token } = response.data;
         console.log("login successful, token:", token);
         // Store the JWT in localStorage (or use cookies for more security)
         localStorage.setItem("jwtToken", token);

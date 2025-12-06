@@ -50,7 +50,7 @@ export default function Register() {
       try {
         // Send POST request to register endpoint
         const response = await axios.post(
-          "http://localhost:5003/api/auth/register",
+          "http://localhost:5050/api/auth/register",
           {
             name: form.name,
             email: form.email,
