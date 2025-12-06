@@ -4,6 +4,7 @@ import Home from "./Pages/Home";
 import Login from "./Pages/Login";
 import Register from "./Pages/Register";
 import Movies from "./Pages/Movies";
+import Navbar from "./components/NavBar";
 import "leaflet/dist/leaflet.css";
 
 const router = createBrowserRouter([
@@ -21,7 +22,12 @@ const router = createBrowserRouter([
   },
   {
     path: "/movies",
-    element: <Movies />,
+    element: (
+      <>
+        <Navbar />
+        <Movies />
+      </>
+    ),
   },
 ]);
 
