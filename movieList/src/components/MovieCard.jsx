@@ -11,8 +11,6 @@ export default function MovieCard({
   runtime,
   genres,
 }) {
-  console.log("runtime:", runtime, title);
-
   const navigate = useNavigate();
 
   return (
@@ -53,16 +51,28 @@ export default function MovieCard({
         className="relative overflow-hidden w-full rounded-xl"
         style={{ aspectRatio: "2 / 3" }}
       >
-        <img
-          src={img}
-          alt={title}
-          className="
-            w-full h-full object-cover
-            transition-all duration-500 
-            group-hover:scale-110
-            group-hover:brightness-50
-          "
-        />
+        <div className="relative w-full h-full">
+          <img
+            src={img}
+            alt={title}
+            className="
+      w-full h-full object-cover
+      transition-all duration-500 
+      group-hover:scale-110
+    "
+          />
+
+          {/* bottom-dim gradient ONLY on hover */}
+          <div
+            className="
+      absolute inset-0 
+      opacity-0 group-hover:opacity-100
+      transition-all duration-500
+      bg-gradient-to-t from-black/80 via-transparent to-transparent
+    "
+          />
+        </div>
+
         {/* Rating inside poster */}
         {rating && (
           <div
@@ -79,18 +89,26 @@ export default function MovieCard({
             <Star size={12} className="text-yellow-400" /> {rating}
           </div>
         )}
+
         {/* Year + Runtime */}
-        {typeof runtime === "number" && year && (
+        {typeof runtime === "number" && (
           <div
             className="
-      absolute top-2 left-2 
-      text-white text-xs opacity-0 
+      absolute bottom-2 left-2 
+      flex items-center gap-2
+      text-[11px]
+      font-medium
+      text-white-300
+      px-4 py-2
+      rounded-lg
+      opacity-0 
       group-hover:opacity-100
       transition-all duration-300
-      bg-black/40 px-2 py-1 rounded
     "
           >
-            {year} • {runtime}m
+            <span>{year}</span>
+            <span className="opacity-70">•</span>
+            <span>{runtime}min</span>
           </div>
         )}
       </div>

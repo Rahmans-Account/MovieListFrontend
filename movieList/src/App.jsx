@@ -6,7 +6,7 @@ import Register from "./Pages/Register";
 import Movies from "./Pages/Movies";
 import Navbar from "./components/NavBar";
 import "leaflet/dist/leaflet.css";
-
+import Movie from "./Pages/Movie";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -26,6 +26,15 @@ const router = createBrowserRouter([
       <>
         <Navbar />
         <Movies />
+      </>
+    ),
+  },
+  {
+    path: "/movie/:id",
+    element: (
+      <>
+        <Navbar />
+        <Movie />
       </>
     ),
   },
