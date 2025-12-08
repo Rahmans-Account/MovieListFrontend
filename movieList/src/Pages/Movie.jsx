@@ -37,7 +37,7 @@ export default function Movie() {
 
       {/* BACKDROP */}
       <div
-        className="absolute inset-0 h-[50vh] bg-cover bg-center"
+        className="absolute inset-0 h-[50vh] bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${movie.backdropUrl})` }}
       >
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/80 to-black" />
@@ -47,7 +47,7 @@ export default function Movie() {
       <div className="relative z-10 w-full pl-20 pr-4 pt-[35vh]">
         <div className="flex gap-10 items-start">
           {/* poster with glossy highlight */}
-          <div className="relative w-[240px] md:w-[300px]">
+          <div className="relative w-60 md:w-[300px]">
             <img
               src={movie.posterUrl}
               alt={movie.title}

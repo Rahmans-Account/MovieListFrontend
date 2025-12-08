@@ -15,3 +15,9 @@ body {
   background-color: #f8fafb; /* subtle page bg */
   color: #0f1724;
 }
+html,
+body {
+  background: #000;
+  margin: 0;
+  padding: 0;
+}

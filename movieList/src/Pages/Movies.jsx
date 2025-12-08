@@ -20,6 +20,7 @@ export default function Movies() {
     "Romance",
     "Sci-Fi",
     "Thriller",
+    "Animation",
   ];
 
   useEffect(() => {
