@@ -8,6 +8,7 @@ import Navbar from "./components/NavBar";
 import "leaflet/dist/leaflet.css";
 import Movie from "./Pages/Movie";
 import UserReview from "./components/UserReview";
+import TopRatedMovies from "./Pages/TopRatedMovies";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -39,6 +40,15 @@ const router = createBrowserRouter([
         <UserReview />
       </>
     ),
+  },
+  {
+  path:"/top10",
+  element :(
+    <>
+    <Navbar />
+    <TopRatedMovies />
+    </>
+  ),
   },
 ]);
 
