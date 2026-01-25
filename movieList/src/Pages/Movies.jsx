@@ -37,7 +37,6 @@ export default function Movies() {
       const res = await axios.get("http://localhost:5050/api/movies", {
         params,
       });
-
       setMovies(res.data);
     } catch (err) {
       console.error("Fetch error", err);

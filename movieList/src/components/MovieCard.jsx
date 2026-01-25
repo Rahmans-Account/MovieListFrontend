@@ -68,7 +68,7 @@ export default function MovieCard({
       absolute inset-0 
       opacity-0 group-hover:opacity-100
       transition-all duration-500
-      bg-gradient-to-t from-black/80 via-transparent to-transparent
+      bg-linear-to-t from-black/80 via-transparent to-transparent
     "
           />
         </div>

@@ -40,7 +40,7 @@ export default function Movie() {
         className="absolute inset-0 h-[50vh] bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${movie.backdropUrl})` }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/80 to-black" />
+        <div className="absolute inset-0 bg-linear-to-b from-transparent via-black/80 to-black" />
       </div>
 
       {/* ===== HERO ROW (everything starts here) ===== */}

@@ -47,7 +47,6 @@ export default function Login() {
 
         // Assuming the backend returns { token: "jwt-token-here" } in response.data
         const { token } = response.data;
-        console.log("login successful, token:", token);
         // Store the JWT in localStorage (or use cookies for more security)
         localStorage.setItem("jwtToken", token);
 
@@ -67,7 +66,7 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-100 via-white to-purple-100 backdrop-blur-xl">
+    <div className="min-h-screen flex items-center justify-center bg-linear-to-br from-blue-100 via-white to-purple-100 backdrop-blur-xl">
       <div className="bg-white/70 backdrop-blur-md border border-gray-200 rounded-3xl shadow-2xl p-10 w-[90%] max-w-lg relative flex flex-col items-center">
         {/* Close Button */}
         <button

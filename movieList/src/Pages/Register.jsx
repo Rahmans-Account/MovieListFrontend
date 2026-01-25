@@ -54,11 +54,11 @@ export default function Register() {
             username: form.username,
             email: form.email,
             password: form.password,
-          }
+          },
         );
 
         console.log("Registration successful:", response.data);
-        navigate("/movies");
+        navigate("/login");
       } catch (err) {
         const errorMessage =
           err.response?.data?.error || "Registration failed. Please try again.";
@@ -70,7 +70,7 @@ export default function Register() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-100 via-white to-blue-100">
+    <div className="min-h-screen flex items-center justify-center bg-linear-to-br from-purple-100 via-white to-blue-100">
       <div className="bg-white/70 p-10 w-[90%] max-w-lg rounded-xl shadow-xl relative">
         <button
           onClick={() => navigate("/")}
