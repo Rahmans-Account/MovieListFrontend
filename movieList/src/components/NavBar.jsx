@@ -55,8 +55,8 @@ export default function Navbar() {
         </button>
 
         <button
-          onClick={() => navigate("/top10")}
-          className={`flex items-center gap-2 ${isActive("/top10")}`}
+          onClick={() => navigate("/my-top-rated")}
+          className={`flex items-center gap-2 ${isActive("/my-top-rated")}`}
         >
           <Trophy size={16} /> My Top 10
         </button>

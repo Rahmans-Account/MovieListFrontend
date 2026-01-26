@@ -9,6 +9,7 @@ import "leaflet/dist/leaflet.css";
 import Movie from "./Pages/Movie";
 import MovieReviews from "./Pages/MovieReviews";
 import UserReview from "./components/UserReview";
+import MyTopRatedMovies from "./Pages/MyTopRatedMovies";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -42,6 +43,15 @@ const router = createBrowserRouter([
       </>
     ),
   },
+  {
+    path:"/my-top-rated",
+    element:(
+      <>
+      <Navbar/>
+      <MyTopRatedMovies/>
+      </>  
+    )
+  }
 ]);
 
 function App() {
