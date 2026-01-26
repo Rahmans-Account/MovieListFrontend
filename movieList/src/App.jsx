@@ -10,6 +10,7 @@ import Movie from "./Pages/Movie";
 import MovieReviews from "./Pages/MovieReviews";
 import UserReview from "./components/UserReview";
 import MyTopRatedMovies from "./Pages/MyTopRatedMovies";
+import MyReviews from "./Pages/MyReviews";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -51,6 +52,15 @@ const router = createBrowserRouter([
       <MyTopRatedMovies/>
       </>  
     )
+  },
+  {
+    path: "/reviews", 
+    element: (
+      <>
+        <Navbar />
+        <MyReviews />
+      </>
+    ),
   }
 ]);
 
